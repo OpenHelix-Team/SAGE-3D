@@ -1,4 +1,4 @@
-# Run SAGE-3D on LIBERO (Simulation)
+# Run SAGE-3D on LIBERO
 
 > This example demonstrates how to run on the **LIBERO** simulation benchmark.`<br/>`
 > We choose **OpenVLA-OFT** as base model for this simulation.
