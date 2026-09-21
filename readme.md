@@ -65,16 +65,6 @@ SAGE-3D
         └── other benchmarks ...
 ```
 
-*CALVIN
-For the CALVIN ABC→D dataset, we use the rlds version from [calvin_abc_rlds](https://huggingface.co/datasets/zhouhongyi/calvin_abc_rlds).
-
-```bash
-git clone --recurse-submodules https://github.com/mees/calvin.git
-$ export CALVIN_ROOT=$(pwd)/calvin
-$ cd $CALVIN_ROOT
-$ sh install.sh
-```
-
 ## 3. Obtaining tor_embeds
 
 Before running `get_midi_episode.py`, you need to download the following 5 models/weights to the corresponding paths in the repository root directory (consistent with the constants in `get_midi_episode.py`):
@@ -177,12 +167,6 @@ Please be sure to test your policy with the same device/GPU used to train it! Ot
 
 ```bash
 # Launch LIBERO-Spatial evals
-python experiments/robot/libero/run_libero_eval.py \
-  --pretrained_checkpoint $CKPT_PATH \
-  --task_suite_name libero_10 \
-  --use_midi_downstream True \
-  --use_midi True \
-  
 python experiments/robot/libero/run_libero_eval.py \
   --pretrained_checkpoint $CKPT_PATH \
   --task_suite_name libero_10 \
